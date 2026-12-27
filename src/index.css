@@ -1,0 +1,118 @@
+:root {
+  color-scheme: dark;
+
+  --font-sans:
+    'Space Grotesk Variable', 'Space Grotesk', ui-sans-serif, system-ui,
+    -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Instrument Serif', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+
+  --bg: #05070b;
+  --ink: #f0eee8;
+  --ink-strong: #ffffff;
+  --muted: #8c93a2;
+  --muted-soft: #5f6676;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.15);
+
+  --accent: #ffb648;
+  --accent-bright: #ffe0b0;
+  --accent-rgb: 255, 182, 72;
+  --accent-ink: #221403;
+
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app[data-accent='amber'] {
+  --accent: #ffb648;
+  --accent-bright: #ffe0b0;
+  --accent-rgb: 255, 182, 72;
+  --accent-ink: #221403;
+}
+
+.app[data-accent='mint'] {
+  --accent: #5ef2c2;
+  --accent-bright: #b9ffea;
+  --accent-rgb: 94, 242, 194;
+  --accent-ink: #032018;
+}
+
+.app[data-accent='ice'] {
+  --accent: #67c8ff;
+  --accent-bright: #bde8ff;
+  --accent-rgb: 103, 200, 255;
+  --accent-ink: #041b2b;
+}
+
+.app[data-accent='rose'] {
+  --accent: #ff7292;
+  --accent-bright: #ffb9c9;
+  --accent-rgb: 255, 114, 146;
+  --accent-ink: #2a0711;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--bg);
+  scrollbar-color: rgba(255, 255, 255, 0.16) var(--bg);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+svg {
+  display: block;
+}
+
+::selection {
+  background: rgba(var(--accent-rgb), 0.35);
+  color: #fff;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
