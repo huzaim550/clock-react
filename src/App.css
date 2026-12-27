@@ -107,7 +107,7 @@
 
 .brand__name {
   color: var(--ink-strong);
-  font-size: 12.5px;
+  font-size: 15.5px;
   font-weight: 600;
   line-height: 1;
   letter-spacing: 0.24em;
@@ -120,7 +120,7 @@
   padding-left: 14px;
   border-left: 1px solid var(--line-strong);
   color: var(--muted-soft);
-  font-size: 9.5px;
+  font-size: 12.5px;
   font-weight: 500;
   line-height: 1.4;
   letter-spacing: 0.2em;
@@ -141,10 +141,10 @@
   height: 38px;
   padding: 0 14px 0 12px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 4px;
   background: rgba(255, 255, 255, 0.026);
   color: var(--muted);
-  font-size: 9.5px;
+  font-size: 12.5px;
   font-weight: 600;
   line-height: 1;
   letter-spacing: 0.2em;
@@ -190,7 +190,7 @@
   height: 38px;
   padding: 0;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 4px;
   background: rgba(255, 255, 255, 0.026);
   color: var(--muted);
   cursor: pointer;
@@ -251,7 +251,7 @@
   gap: 6px;
   padding: 4px 0;
   color: var(--accent);
-  font-size: 10.5px;
+  font-size: 12.5px;
   font-weight: 600;
   line-height: 1;
   letter-spacing: 0.2em;
@@ -273,7 +273,7 @@
 
 .zone-line__city {
   color: var(--ink);
-  font-size: 11.5px;
+  font-size: 12.5px;
   font-weight: 500;
   line-height: 1;
   letter-spacing: 0.16em;
@@ -283,7 +283,7 @@
 .zone-line__offset {
   padding: 5px 8px 4px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 4px;
   background: rgba(255, 255, 255, 0.025);
   color: var(--muted);
   font-size: 9.5px;
