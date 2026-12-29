@@ -1,0 +1,8 @@
+services:
+  clock:
+    image: clock
+    container_name: react-clock
+    ports:
+      - "8080:80"
+
+    restart: unless-stopped

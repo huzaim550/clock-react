@@ -1,0 +1,4 @@
+"docker build -t clock ."
+"docker run -d -p 8080:80 --name clock-react clock"
+docker run -d -p [PORT] --name [NAME] [IMAGE] 
+
